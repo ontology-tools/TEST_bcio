@@ -184,6 +184,8 @@ build_configurations:
   stages:
   - name: PREPARATION
   - name: EXTERNAL_IMPORTS
+    args:
+      use_existing_file: true
   - name: VALIDATION
   - name: EXCEL2OWL
   - name: MERGE
